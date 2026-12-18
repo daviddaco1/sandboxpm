@@ -8,6 +8,20 @@ Notable changes to sandboxpm, release by release. Versions follow
 [Semantic Versioning](https://semver.org/). The full log lives in
 [`CHANGELOG.md`](https://github.com/daviddaco1/sandboxpm/blob/main/CHANGELOG.md).
 
+## 0.1.4 — 2026-12-18
+
+**Security**
+
+- `tar` bumped to 8.1.9, fixing high-severity issues in tarball extraction.
+- `next` bumped to 15.5.31, fixing a critical advisory and several others.
+- `js-yaml`, `semver` and dev tooling (`vite`, `vitest`, `rimraf`)
+  bumped to patched versions; `pnpm audit` reports no high or critical issues.
+
+**Changed**
+
+- Routine dependency maintenance across the workspace.
+- CI: `pnpm/action-setup` bumped to v6.1.0.
+
 ## 0.1.3 — 2026-08-24
 
 **Security**

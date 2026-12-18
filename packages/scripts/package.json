@@ -1,6 +1,6 @@
 {
   "name": "@sandboxpm/scripts",
-  "version": "0.1.3",
+  "version": "0.1.4",
   "description": "Interactive install-script approval and Docker/Hyper-V sandbox runner for sandboxpm",
   "license": "MIT",
   "repository": {

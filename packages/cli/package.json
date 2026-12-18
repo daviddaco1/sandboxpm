@@ -1,6 +1,6 @@
 {
   "name": "sandboxpm",
-  "version": "0.1.3",
+  "version": "0.1.4",
   "description": "A security-first, zero-trust package manager for Node.js — never runs install scripts without consent.",
   "license": "MIT",
   "repository": {
@@ -42,7 +42,7 @@
     "ora": "^8.2.0",
     "pino": "^9.14.0",
     "pino-pretty": "^11.3.0",
-    "semver": "^7.8.5"
+    "semver": "^7.8.6"
   },
   "devDependencies": {
     "@types/dockerode": "^3.3.47",
